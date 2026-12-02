@@ -1,3 +1,4 @@
+import utils.transport
 import utils.session
 from gui import VotingAppGUI
 import tkinter as tk
